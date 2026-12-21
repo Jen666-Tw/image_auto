@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="480" viewBox="0 0 780 480" font-family="Microsoft JhengHei, Noto Sans TC, PingFang TC, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7b5ea7"/>
+    </marker>
+  </defs>
+  <rect width="780" height="480" rx="12" fill="#ffffff"/>
+  <text x="390.0" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#333333">電容補償前後（電感性負載，P 不變）</text>
+
+  <!-- P -->
+  <line x1="90" y1="385" x2="470.0" y2="385" stroke="#2a9d8f" stroke-width="5" stroke-linecap="round"/>
+  <!-- 補償前：Q 與 S -->
+  <line x1="470.0" y1="385" x2="470.0" y2="100.0" stroke="#e76f51" stroke-width="5" stroke-linecap="round"/>
+  <line x1="90" y1="385" x2="470.0" y2="100.0" stroke="#8d99ae" stroke-width="4" stroke-dasharray="9 6" stroke-linecap="round"/>
+  <!-- 補償後：S -->
+  <line x1="90" y1="385" x2="470.0" y2="252.0" stroke="#2b5f8a" stroke-width="5" stroke-linecap="round"/>
+  <!-- 電容器的 Q（向下） -->
+  <line x1="470.0" y1="100.0" x2="508.0" y2="100.0" stroke="#7b5ea7" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="470.0" y1="252.0" x2="508.0" y2="252.0" stroke="#7b5ea7" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="508.0" y1="100.0" x2="508.0" y2="250.0" stroke="#7b5ea7" stroke-width="5" marker-end="url(#ah)"/>
+  <circle cx="470.0" cy="252.0" r="5" fill="#2b5f8a"/>
+
+  <!-- 角度 -->
+  <path d="M195,385 A105,105 0 0 0 174.0,322.0" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <path d="M160,385 A70,70 0 0 0 156.1,361.9" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <text x="202" y="327" font-size="17" fill="#8d99ae" font-style="italic">θ₁</text>
+  <text x="170" y="375" font-size="16" fill="#2b5f8a" font-style="italic">θ₂</text>
+
+  <!-- 標籤 -->
+  <text x="280.0" y="415" text-anchor="middle" font-size="17" font-weight="bold" fill="#2a9d8f">P = 100 kW（補償前後不變）</text>
+  <text x="266.8" y="224.9" text-anchor="middle" font-size="16" font-weight="bold" fill="#8d99ae" transform="rotate(-36.87 266.8 224.9)">補償前 S = 125 kVA</text>
+  <text x="287.3" y="339.3" text-anchor="middle" font-size="16" font-weight="bold" fill="#2b5f8a" transform="rotate(-19.29 287.3 339.3)">補償後 S′ = 106 kVA</text>
+
+  <text x="524.0" y="174.0" font-size="16" font-weight="bold" fill="#7b5ea7">電容器 Q<tspan dy="4" font-size="12">C</tspan><tspan dy="-4"> = −40 kVAR</tspan></text>
+  <text x="524.0" y="196.0" font-size="14" fill="#333333">向下，抵銷一部分 Q</text>
+  <text x="524.0" y="280.0" font-size="16" font-weight="bold" fill="#2b5f8a">剩餘 Q′ = 35 kVAR</text>
+  <text x="524.0" y="361" font-size="16" font-weight="bold" fill="#e76f51">負載 Q = 75 kVAR</text>
+  <text x="524.0" y="381" font-size="14" fill="#333333">電感性，電流落後</text>
+
+  <!-- 公式 -->
+  <text x="390.0" y="440" text-anchor="middle" font-size="16" fill="#333333">Q<tspan dy="4" font-size="12">C</tspan><tspan dy="-4"> = P (tanθ₁ − tanθ₂) = 100 × (0.75 − 0.35) = 40 kVAR</tspan></text>
+  <text x="390.0" y="466" text-anchor="middle" font-size="16" fill="#333333">θ₁ = 36.9° → θ₂ = 19.3°；PF：0.80 → 0.94（落後）；P 不變、Q 變小，S 變短</text>
+</svg>
