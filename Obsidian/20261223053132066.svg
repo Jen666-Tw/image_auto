@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="700" viewBox="0 0 800 700" font-family="Microsoft JhengHei, Noto Sans TC, PingFang TC, sans-serif">
+<rect width="800" height="700" rx="12" fill="#ffffff"/>
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7785"/></marker></defs>
+<text x="400.0" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#333333">功率三角形的兩種畫法（正負號約定不同）</text>
+<text x="200.0" y="52" text-anchor="middle" font-size="16" font-weight="bold" fill="#2b5f8a">講義畫法：S = E·I</text>
+<text x="200.0" y="68" text-anchor="middle" font-size="12" fill="#555555">相量圖，Q 的方向 = I 的虛部方向</text>
+<text x="600.0" y="52" text-anchor="middle" font-size="16" font-weight="bold" fill="#2b5f8a">電力慣例：S = E·I*（I 取共軛）</text>
+<text x="600.0" y="68" text-anchor="middle" font-size="12" fill="#555555">電感性吸收正的 Q，補償時 Q 直接加減</text>
+<line x1="400" y1="78" x2="400" y2="602" stroke="#d5dbe1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="14" y1="340" x2="786" y2="340" stroke="#d5dbe1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="16" y="94" font-size="15" font-weight="bold" fill="#333333">電感性負載</text>
+<text x="16" y="113" font-size="12.5" fill="#555555">I 落後 E（I 在 E 下方）</text>
+<line x1="70" y1="205" x2="264.99981242598903" y2="205" stroke="#9aa5b1" stroke-width="2" marker-end="url(#ah)"/>
+<text x="267.99981242598903" y="197" font-size="13" fill="#6b7785" font-style="italic">E（參考）</text>
+<polygon points="70,205 209.999812425989,205 209.999812425989,310.00025009821593" fill="#f1f5f9"/>
+<line x1="70" y1="205" x2="209.999812425989" y2="205" stroke="#2a9d8f" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="209.999812425989" y1="205" x2="209.999812425989" y2="310.00025009821593" stroke="#e76f51" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="70" y1="205" x2="209.999812425989" y2="310.00025009821593" stroke="#2b5f8a" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M198.999812425989,205 L198.999812425989,216 L209.999812425989,216" fill="none" stroke="#333333" stroke-width="1.3"/>
+<path d="M112,205 A42,42 0 0 1 103.6,230.2" fill="none" stroke="#333333" stroke-width="1.3"/>
+<text x="120.1" y="227.7" font-size="15" font-style="italic" fill="#333333">θ</text>
+<text x="139.99990621299452" y="196" text-anchor="middle" font-size="15" font-weight="bold" fill="#2a9d8f">P</text>
+<text x="219.999812425989" y="262.50012504910796" font-size="15" font-weight="bold" fill="#e76f51">Q</text>
+<text x="130.4" y="270.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#2b5f8a" transform="rotate(36.87 130.4 270.3)">S</text>
+<text x="139.99990621299452" y="326" text-anchor="middle" font-size="16" font-weight="bold" fill="#333333">S = P − jQ</text>
+<text x="16" y="364" font-size="15" font-weight="bold" fill="#333333">電容性負載</text>
+<text x="16" y="383" font-size="12.5" fill="#555555">I 超前 E（I 在 E 上方）</text>
+<line x1="70" y1="475" x2="264.99981242598903" y2="475" stroke="#9aa5b1" stroke-width="2" marker-end="url(#ah)"/>
+<text x="267.99981242598903" y="493" font-size="13" fill="#6b7785" font-style="italic">E（參考）</text>
+<polygon points="70,475 209.999812425989,475 209.999812425989,369.99974990178407" fill="#f1f5f9"/>
+<line x1="70" y1="475" x2="209.999812425989" y2="475" stroke="#2a9d8f" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="209.999812425989" y1="475" x2="209.999812425989" y2="369.99974990178407" stroke="#e76f51" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="70" y1="475" x2="209.999812425989" y2="369.99974990178407" stroke="#2b5f8a" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M198.999812425989,475 L198.999812425989,464 L209.999812425989,464" fill="none" stroke="#333333" stroke-width="1.3"/>
+<path d="M112,475 A42,42 0 0 0 103.6,449.8" fill="none" stroke="#333333" stroke-width="1.3"/>
+<text x="120.1" y="462.3" font-size="15" font-style="italic" fill="#333333">θ</text>
+<text x="139.99990621299452" y="495" text-anchor="middle" font-size="15" font-weight="bold" fill="#2a9d8f">P</text>
+<text x="219.999812425989" y="427.49987495089204" font-size="15" font-weight="bold" fill="#e76f51">Q</text>
+<text x="130.4" y="409.7" text-anchor="middle" font-size="18" font-weight="bold" fill="#2b5f8a" transform="rotate(-36.87 130.4 409.7)">S</text>
+<text x="139.99990621299452" y="596" text-anchor="middle" font-size="16" font-weight="bold" fill="#333333">S = P + jQ</text>
+<text x="416" y="94" font-size="15" font-weight="bold" fill="#333333">電感性負載</text>
+<text x="416" y="113" font-size="12.5" fill="#555555">I 落後 E</text>
+<line x1="470" y1="205" x2="664.999812425989" y2="205" stroke="#9aa5b1" stroke-width="2" marker-end="url(#ah)"/>
+<text x="667.999812425989" y="223" font-size="13" fill="#6b7785" font-style="italic">E（參考）</text>
+<polygon points="470,205 609.999812425989,205 609.999812425989,99.99974990178406" fill="#f1f5f9"/>
+<line x1="470" y1="205" x2="609.999812425989" y2="205" stroke="#2a9d8f" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="609.999812425989" y1="205" x2="609.999812425989" y2="99.99974990178406" stroke="#e76f51" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="470" y1="205" x2="609.999812425989" y2="99.99974990178406" stroke="#2b5f8a" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M598.999812425989,205 L598.999812425989,194 L609.999812425989,194" fill="none" stroke="#333333" stroke-width="1.3"/>
+<path d="M512,205 A42,42 0 0 0 503.6,179.8" fill="none" stroke="#333333" stroke-width="1.3"/>
+<text x="520.1" y="192.3" font-size="15" font-style="italic" fill="#333333">θ</text>
+<text x="539.9999062129945" y="225" text-anchor="middle" font-size="15" font-weight="bold" fill="#2a9d8f">P</text>
+<text x="619.999812425989" y="157.49987495089204" font-size="15" font-weight="bold" fill="#e76f51">Q</text>
+<text x="530.4" y="139.7" text-anchor="middle" font-size="18" font-weight="bold" fill="#2b5f8a" transform="rotate(-36.87 530.4 139.7)">S</text>
+<text x="539.9999062129945" y="326" text-anchor="middle" font-size="16" font-weight="bold" fill="#333333">S = P + jQ</text>
+<text x="416" y="364" font-size="15" font-weight="bold" fill="#333333">電容性負載</text>
+<text x="416" y="383" font-size="12.5" fill="#555555">I 超前 E</text>
+<line x1="470" y1="475" x2="664.999812425989" y2="475" stroke="#9aa5b1" stroke-width="2" marker-end="url(#ah)"/>
+<text x="667.999812425989" y="467" font-size="13" fill="#6b7785" font-style="italic">E（參考）</text>
+<polygon points="470,475 609.999812425989,475 609.999812425989,580.0002500982159" fill="#f1f5f9"/>
+<line x1="470" y1="475" x2="609.999812425989" y2="475" stroke="#2a9d8f" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="609.999812425989" y1="475" x2="609.999812425989" y2="580.0002500982159" stroke="#e76f51" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="470" y1="475" x2="609.999812425989" y2="580.0002500982159" stroke="#2b5f8a" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M598.999812425989,475 L598.999812425989,486 L609.999812425989,486" fill="none" stroke="#333333" stroke-width="1.3"/>
+<path d="M512,475 A42,42 0 0 1 503.6,500.2" fill="none" stroke="#333333" stroke-width="1.3"/>
+<text x="520.1" y="497.7" font-size="15" font-style="italic" fill="#333333">θ</text>
+<text x="539.9999062129945" y="466" text-anchor="middle" font-size="15" font-weight="bold" fill="#2a9d8f">P</text>
+<text x="619.999812425989" y="532.500125049108" font-size="15" font-weight="bold" fill="#e76f51">Q</text>
+<text x="530.4" y="540.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#2b5f8a" transform="rotate(36.87 530.4 540.3)">S</text>
+<text x="539.9999062129945" y="596" text-anchor="middle" font-size="16" font-weight="bold" fill="#333333">S = P − jQ</text>
+<text x="400.0" y="686" text-anchor="middle" font-size="14" fill="#333333">兩邊的 P、Q、S 長度與角度 θ 完全相同，只有 Q 的方向（正負號約定）不同</text>
+</svg>
